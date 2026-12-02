@@ -68,7 +68,7 @@ test.describe('Workflow - Calculate WorkItem Readiness Flags (63072)', () => {
     await recordUrl(testInfo, record.url, `${type} #${record.id}`);
   }
 
-  // ================================================================== builders (run once, reused)
+  // ===================================================================== builders (run once, reused)
   async function deliverableType(f, testInfo, tc) {
     if (cache.dt) return cache.dt;
     const n = nextAttempt('dt');
